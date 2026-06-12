@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Student Panel</h2>
+
+      <!-- USER NAME (IMPORTANT) -->
+      <p id="userName">Welcome</p>
+
+      <button onclick="logout()">Logout</button>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+      <h1>Dashboard</h1>
+
+      <!-- Attendance -->
+      <div class="card">
+        <h3>Attendance</h3>
+        <p id="attendance">Loading...</p>
+      </div>
+
+      <!-- Courses -->
+      <div class="card">
+        <h3>Courses</h3>
+        <div id="courses"></div>
+      </div>
+
+      <!-- Assignments -->
+      <div class="card">
+        <h3>Assignments</h3>
+        <ul id="assignments"></ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+  <h2>Student Login</h2>
+
+  <input type="email" id="email" placeholder="Enter Email" required>
+  <input type="password" id="password" placeholder="Enter Password" required>
+
+  <!-- FIX: added id to control "checking..." -->
+  <button id="loginBtn" onclick="login()">Login</button>
+
+  <!-- message area -->
+  <p id="message"></p>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

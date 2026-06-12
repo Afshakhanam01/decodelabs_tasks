@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EduTrack - Student Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="landing-container">
+
+  <!-- Header -->
+  <header class="top-bar">
+    <h1>📘 EduTrack Dashboard</h1>
+    <button class="login-btn" onclick="goToLogin()">Login</button>
+  </header>
+
+  <!-- Cards -->
+  <section class="cards">
+
+    <div class="card courses">
+      <h3>📚 Courses</h3>
+      <p>Web Development</p>
+      <p>Java Programming</p>
+      <p>Database Management</p>
+    </div>
+
+    <div class="card assignments">
+      <h3>📝 Assignments</h3>
+      <p>HTML Project</p>
+      <p>DBMS Assignment</p>
+      <p>Java Mini Project</p>
+    </div>
+
+    <div class="card progress">
+      <h3>📈 Progress</h3>
+      <p>Overall Completion: 75%</p>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>Welcome to EduTrack Student Learning System</p>
+  </footer>
+
+</div>
+
+<script>
+  function goToLogin() {
+    window.location.href = "login.html";
+  }
+</script>
+
+</body>
+</html>
